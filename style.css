@@ -46,7 +46,8 @@
 
 .homeimage {
   width: 100%;
-  height: calc(100vh + 96px);
+  height: 100vh;
   object-fit: cover;
+  object-position: bottom;
   display: block;
 }
