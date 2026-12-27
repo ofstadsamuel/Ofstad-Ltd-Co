@@ -43,3 +43,11 @@
 .tab-panel.active {
   display: flex;
 }
+
+.homeimage {
+   height: 100vh;
+    width: 100vw;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
