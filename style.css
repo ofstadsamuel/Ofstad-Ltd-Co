@@ -54,7 +54,7 @@
 
 .homeimage {
   width: 100%;
-  height: calc(100vh - 99px);
+  height: 100vh;
   object-fit: cover;
   object-position: bottom;
   display: block;
@@ -122,7 +122,7 @@ h2 {
   color: #fff;
   text-align: center;
   width: 90%;
-  max-width: 700px;
-  font-size: 42px;
+  max-width: 1200px;
+  font-size: 21px;
   margin-bottom: 12px;
 }
