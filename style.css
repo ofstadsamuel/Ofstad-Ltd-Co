@@ -8,7 +8,7 @@
   
 }
 .tabslist {
-  display: flex
+  display: flex;
   position: sticky;
   top: 0;
   background-color: #425C6B;
@@ -45,8 +45,7 @@
 }
 
 .homeimage {
-  width: 100vw;
-  height: 100vh;
+  height: calc(100vh - 96px);
   object-fit: cover;
   display: block;
 }
