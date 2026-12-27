@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="tabs-container">
+    <div class="tabslist" role="tabslist">
+        <button class="tab-btn active" role="tab" aria selected="true" data-target="tab-1">Home</button>
+        <button class="tab-btn" role="tab" aria selected="false" data-target="tab-2">Services</button>
+        <button class="tab-btn" role="tab" aria selected="false" data-target="tab-3">About</button>
+        <button class="tab-btn" role="tab" aria selected="false" data-target="tab-4">Contact Us</button>
+    </div>
+    
+    <div class=tab-content-area>
+        <div id="tab-1" class="tab-panel active" role="tabpanel">
+            <img src="coolpicture.jpg" alt="coolpicture" class="image" object-fit: cover>
+        </div>
+        <div id="tab-2" class="tab-panel active" role="tabpanel">
+            <p>we do this and that and stuff</p>
+        </div>
+        <div id="tab-3" class="tab-panel active" role="tabpanel">
+            <p>we like dead bodies and junk</p>
+        </div>
+        <div id="tab-4" class="tab-panel active" role="tabpanel">
+            <p>email</p>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
