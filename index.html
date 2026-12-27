@@ -24,7 +24,20 @@
             <p>about us</p>
         </div>
         <div id="tab-4" class="tab-panel" role="tabpanel">
-            <p>email</p>
+            <form action="https://formspree.io" method="POST" class="contact-form">
+        <h2>Contact Us</h2>
+        
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your name">
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" required placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+    </form>
         </div>
     </div>
 </div>
