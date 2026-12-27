@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.tabs-container {
+  
+}
+.tabslist {
+  display: flex
+  position: sticky;
+  top: 0;
+  background-color: #425C6B;
+  z-index: 100;
+  text-align: center;
+  
+}
+.tab-btn {
+  background: none;
+  border: none;
+  padding: 40px 30px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+}
+
+.tab-btn:hover {
+  color: #fff9;
+}
+
+.tab-btn.active {
+  color: #fff9;
+}
+
+.tab-panel {
+  display: none;
+  padding: 20px 0;
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+.tab-panel.active {
+  display: flex;
+}
