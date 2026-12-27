@@ -13,7 +13,7 @@
   top: 0;
   background-color: #425C6B;
   z-index: 100;
-  text-align: center;
+  justify-content: center;
   
 }
 .tab-btn {
