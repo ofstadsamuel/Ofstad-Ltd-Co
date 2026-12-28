@@ -1,30 +1,84 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Ofstad Ltd Co</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1e222b">
+  <title>Ofstad Ltd Co | Funeral Service Support</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<nav class="navbar">
+<body class="home-page">
+  <nav class="navbar">
     <div class="logo">Ofstad Ltd Co</div>
-  
-  <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
-    ☰
-  </button>
 
-  <ul class="nav-links" id="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-</nav>
-<div class="hero-container">
-    <img src="flowerontombstone.jpg" alt="PlacingFlowerOnGravestone" class="homeimage">
-    <div class="hero-text">
-        <h1>Supporting the Undertaker, Skilled in the Undertaking</h1>
-    </div>
-</div>
-<script src="script.js"></script>
+    <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+      ☰
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="hero-container home-hero">
+      <img src="flowerontombstone.jpg" alt="A flower being placed at a graveside" class="homeimage">
+      <div class="home-hero-shade" aria-hidden="true"></div>
+      <div class="hero-text home-hero-content">
+        <p class="home-eyebrow">Steady, thoughtful support</p>
+        <h1>Supporting the undertaker.<br><span>Skilled in the undertaking.</span></h1>
+        <p class="home-hero-copy">Reliable, respectful help for funeral professionals—and the families they serve.</p>
+        <div class="home-hero-actions">
+          <a class="home-primary-link" href="services.html">Explore our services <span aria-hidden="true">→</span></a>
+          <a class="home-secondary-link" href="about.html">Get to know us</a>
+        </div>
+      </div>
+      <div class="home-hero-caption" aria-hidden="true">Care in every detail</div>
+    </section>
+
+    <section class="home-intro">
+      <p class="home-section-kicker">A trusted presence</p>
+      <h2>When every detail matters,<br>good support makes a difference.</h2>
+      <p>Funeral work calls for skill, sensitivity, and a calm presence. We work alongside undertakers to help each service run with care, dignity, and attention to the people at its heart.</p>
+    </section>
+
+    <section class="home-services">
+      <div class="home-services-heading">
+        <div>
+          <p class="home-section-kicker">How we help</p>
+          <h2>Practical support.<br>Delivered with care.</h2>
+        </div>
+        <a href="services.html" class="home-text-link">View all services <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="home-service-cards">
+        <article class="home-service-card">
+          <span class="home-card-number">01</span>
+          <h3>Steady hands</h3>
+          <p>Capable, dependable assistance to support the smooth running of funeral services.</p>
+        </article>
+        <article class="home-service-card">
+          <span class="home-card-number">02</span>
+          <h3>Thoughtful care</h3>
+          <p>A respectful approach to every person, family, and responsibility entrusted to us.</p>
+        </article>
+        <article class="home-service-card">
+          <span class="home-card-number">03</span>
+          <h3>Reliable teamwork</h3>
+          <p>A calm and considerate presence, working in step with your team when it matters.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-cta">
+      <p class="home-section-kicker">Here when you need us</p>
+      <h2>Let’s make thoughtful support part of your team.</h2>
+      <a href="contact.html">Talk with us <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
