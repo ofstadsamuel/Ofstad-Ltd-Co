@@ -9,8 +9,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem 2rem;
-  background-color: #333;
+  padding: 2.7rem 2rem;
+  background-color: #1e222b;
   color: white;
   position: relative;
 }
@@ -19,14 +19,30 @@
   display: flex;
   list-style: none;
   gap: 1.5rem;
-  margin: 0;
-  padding: 0;
 }
 
 .nav-links a {
   color: white;
   text-decoration: none;
+  font-family: "Bebas Neue", "Six Caps", ;
 }
+
+.logo {
+  font-size: 25px;
+  font-family: Montserrat, Gotham, "Bebas Neue", Metropolis;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+}
+
+.contact-btn {
+  background-color:#3c4d73;
+  color: white;
+  padding: 10px 50px;
+  border-radius: 5px;
+  font-size: 17px;
+  font-family: Montserrat, Gotham, "Plus Jakarta Sans", Metropolis;
+}
+
 
 .hamburger {
   display: none; /* Hidden by default on large screens */
@@ -55,12 +71,19 @@
     text-align: center;
   }
 
+.nav-links a[href="contact.html"] {
+    background-color:transparent;
+    color: white;
+    padding: ;
+    border-radius: ;
+    font-size: ;
+    font-family: "Bebas Neue", "Six Caps";
+}
   /* This class gets added by JavaScript when the button is clicked */
   .nav-links.active {
     display: flex; 
   }
 }
-
 
 .homeimage {
   width: 100%;
