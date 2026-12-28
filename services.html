@@ -1,25 +1,84 @@
-<!Doctype html>
-<html>
-  <head>
-    <title>services</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-<nav class="navbar">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Ofstad Ltd Co</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="services-page">
+  <nav class="navbar">
     <div class="logo">Ofstad Ltd Co</div>
-  
-  <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
-    ☰
-  </button>
 
-  <ul class="nav-links" id="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-</nav>
-<p>services</p>
-    <script>src="script.js"</script>
-  </body>
+    <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+      ☰
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html" aria-current="page">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="services-hero">
+      <div class="services-hero-content">
+        <p class="services-eyebrow">What we do</p>
+        <h1>Considered support for the work that matters.</h1>
+        <p>We work alongside funeral professionals, offering dependable help with a steady hand and a thoughtful approach.</p>
+        <a href="contact.html" class="services-hero-link">Discuss your needs <span aria-hidden="true">→</span></a>
+      </div>
+      <span class="services-hero-mark" aria-hidden="true">✳</span>
+    </section>
+
+    <section class="services-overview">
+      <div class="services-overview-label">Our approach <span>01 — 03</span></div>
+      <div class="services-overview-copy">
+        <h2>Good service begins with understanding.</h2>
+        <p>Every team and every farewell is different. We take time to understand what’s needed, then bring care, professionalism, and attention to detail to the work.</p>
+      </div>
+    </section>
+
+    <section class="services-list">
+      <article class="service-detail">
+        <div class="service-detail-number">01</div>
+        <div class="service-detail-copy">
+          <p class="service-detail-kicker">Professional support</p>
+          <h2>Practical help for funeral teams.</h2>
+          <p>We provide capable assistance to undertakers, helping with the responsibilities and service details that call for an extra pair of steady hands.</p>
+        </div>
+        <div class="service-detail-note">Prepared<br>and dependable</div>
+      </article>
+      <article class="service-detail">
+        <div class="service-detail-number">02</div>
+        <div class="service-detail-copy">
+          <p class="service-detail-kicker">A considerate presence</p>
+          <h2>Care that respects the moment.</h2>
+          <p>We understand the sensitivity of this work. Our manner is discreet, patient, and respectful of each person and family we encounter.</p>
+        </div>
+        <div class="service-detail-note">Dignity<br>in every detail</div>
+      </article>
+      <article class="service-detail">
+        <div class="service-detail-number">03</div>
+        <div class="service-detail-copy">
+          <p class="service-detail-kicker">Working together</p>
+          <h2>Reliable support, in step with you.</h2>
+          <p>Clear communication and a calm, cooperative approach help us fit naturally into your team and the way you work.</p>
+        </div>
+        <div class="service-detail-note">A steady<br>team presence</div>
+      </article>
+    </section>
+
+    <section class="services-promise">
+      <p class="services-eyebrow">Here to help</p>
+      <h2>Looking for thoughtful, reliable support?</h2>
+      <p>Tell us what your team needs. We’d be glad to start a conversation.</p>
+      <a href="contact.html">Get in touch <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
 </html>
